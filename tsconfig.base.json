@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@adhd-access/core": ["./packages/core/src/index.ts"],
+      "@adhd-access/dom": ["./packages/dom/src/index.ts"],
+      "@adhd-access/focus": ["./packages/focus/src/index.ts"],
+      "@adhd-access/toolkit": ["./packages/toolkit/src/index.ts"]
+    }
+  }
+}

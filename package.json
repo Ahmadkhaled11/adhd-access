@@ -1,0 +1,29 @@
+{
+  "name": "adhd-access-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ADHD accessibility toolkit packages.",
+  "workspaces": [
+    "packages/core",
+    "packages/dom",
+    "packages/focus",
+    "packages/toolkit",
+    "apps/demo"
+  ],
+  "scripts": {
+    "build": "npm run build -w @adhd-access/core && npm run build -w @adhd-access/dom && npm run build -w @adhd-access/focus && npm run build -w @adhd-access/toolkit && npm run build -w @adhd-access/demo",
+    "dev": "npm run dev -w @adhd-access/demo",
+    "pack:dry": "npm pack --dry-run -w @adhd-access/core && npm pack --dry-run -w @adhd-access/dom && npm pack --dry-run -w @adhd-access/focus && npm pack --dry-run -w @adhd-access/toolkit",
+    "test": "vitest run",
+    "type-check": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "jsdom": "^25.0.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
